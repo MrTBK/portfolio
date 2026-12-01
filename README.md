@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Site-mrtbk.github.io%2Fportfolio-0ea5e9?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mrtbk.github.io/portfolio/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-MrTBK-slate?style=for-the-badge&logo=github)](https://github.com/MrTBK)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed_Aziz_Tabakh-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohamed-aziz-tabakh-7b4674234)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed_Aziz_Tabakh-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aziz-tabakh)
 
 Welcome to the official repository for **Mohamed Aziz Tabakh's** personal portfolio website.
 
@@ -113,7 +113,7 @@ Anyone can clone and run this portfolio locally without requiring Node.js or ext
 Feel free to connect or reach out regarding internship opportunities, data engineering projects, or technical collaboration:
 
 - **Email**: [Mohamedaziz.tabakh@esen.tn](mailto:Mohamedaziz.tabakh@esen.tn)
-- **LinkedIn**: [linkedin.com/in/mohamed-aziz-tabakh-7b4674234](https://www.linkedin.com/in/mohamed-aziz-tabakh-7b4674234)
+- **LinkedIn**: [linkedin.com/in/aziz-tabakh](https://www.linkedin.com/in/aziz-tabakh)
 - **GitHub**: [@MrTBK](https://github.com/MrTBK)
 - **Phone / WhatsApp**: +216 56 597 139
 - **Location**: Tunis, Tunisia
