@@ -56,7 +56,7 @@ const translations = {
     "projects.tag": "Portfolio Showcase",
     "projects.heading": "Featured Projects",
     "projects.subtitle": "Selected projects spanning data engineering, BI analytics, software development, and applied AI.",
-    "projects.filter_all": "All (7)",
+    "projects.filter_all": "All (9)",
     "projects.filter_data": "Data & BI",
     "projects.filter_apps": "Web & Applications",
     "projects.filter_ai": "Applied AI & Analytics",
@@ -93,6 +93,14 @@ const translations = {
     "project.masroufi_badge": "100% Offline App",
     "project.masroufi_title": "Masroufi (مصروفي)",
     "project.masroufi_desc": "Privacy-first personal finance and expense budgeting mobile app. Engineered to run completely offline without external cloud tracking, utilizing encrypted local SQLite storage and a multilingual responsive UI.",
+
+    "project.tunispack_badge": "Industrial BI",
+    "project.tunispack_title": "TunisPack Industries — Industrial BI",
+    "project.tunispack_desc": "Academic industrial BI audit and decision platform for TunisPack Industries (ESEN Manouba). Built a Power Query M cleaning pipeline (4,167 valid rows, 28 quarantined errors), a 6-fact-table star schema with 12 DAX measures, and a 5-page executive dashboard covering 27.7M produced units and 95.98% plan realization.",
+
+    "project.salespulse_badge": "Commercial BI",
+    "project.salespulse_title": "SalesPulse — Commercial BI Platform",
+    "project.salespulse_desc": "Full-stack sales intelligence platform built on Sample Superstore (5,009 orders, $2.3M revenue) with a SQLite star-schema warehouse, regional/product/customer drill-downs, data quality ledger, 5-step CSV import wizard, audit logs, and role-based access control.",
 
     // Experience Section
     "exp.tag": "Career Track",
@@ -263,7 +271,7 @@ const translations = {
     "projects.tag": "Portfolio & Réalisations",
     "projects.heading": "Projets Phares",
     "projects.subtitle": "Sélection de projets couvrant l'ingénierie des données, l'analyse décisionnelle, le développement logiciel et l'IA appliquée.",
-    "projects.filter_all": "Tous (7)",
+    "projects.filter_all": "Tous (9)",
     "projects.filter_data": "Données & BI",
     "projects.filter_apps": "Web & Applications",
     "projects.filter_ai": "IA Appliquée & Analyse",
@@ -300,6 +308,14 @@ const translations = {
     "project.masroufi_badge": "App 100% Hors-ligne",
     "project.masroufi_title": "Masroufi (مصروفي)",
     "project.masroufi_desc": "Application mobile de gestion budgétaire et de dépenses personnelles axée sur la confidentialité. Conçue pour fonctionner entièrement hors ligne sans traçage externe, avec stockage SQLite local chiffré et interface responsive multilingue.",
+
+    "project.tunispack_badge": "BI Industrielle",
+    "project.tunispack_title": "TunisPack Industries — Pilotage BI",
+    "project.tunispack_desc": "Audit et chaîne décisionnelle pour TunisPack Industries (ESEN Manouba). Extraction CSV UTF-8, nettoyage Power Query M (4 167 lignes conformes, 28 erreurs isolées), modèle en étoile à 6 tables de faits avec 12 mesures DAX et tableau de bord interactif en 5 pages (27,7 M pièces, 95,98 % de réalisation).",
+
+    "project.salespulse_badge": "BI Commerciale",
+    "project.salespulse_title": "SalesPulse — Plateforme BI Commerciale",
+    "project.salespulse_desc": "Plateforme full-stack d'intelligence commerciale sur Sample Superstore (5 009 commandes, 2,3 M$ de chiffre d'affaires) avec entrepôt SQLite en étoile, analyses régionales et clients, registre de qualité des données, assistant d'import CSV en 5 étapes et contrôle d'accès par rôle.",
 
     // Experience Section
     "exp.tag": "Parcours Professionnel",

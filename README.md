@@ -41,6 +41,8 @@ This website showcases technical projects, professional experience, competitive 
 | **[SupplyChainIQ](https://github.com/MrTBK/SupplyChainIQ)** | Operations & Analytics | Python, scikit-learn, Power BI, FastAPI | Predictive demand forecasting with Prophet/ARIMA, safety stock optimization, and supplier performance scoring. |
 | **[MaintIQ](https://github.com/MrTBK/MaintIQ)** | Predictive Analytics | FastAPI, React 19, PostgreSQL, scikit-learn | Industrial equipment anomaly detection using rolling z-scores and maintenance lifecycle management. |
 | **[Masroufi (مصروفي)](https://github.com/MrTBK/Masroufi)** | Mobile Application | Flutter / Mobile, SQLite Local | 100% offline, privacy-first personal budgeting and expense tracking app with local SQLite storage. |
+| **[TunisPack Industries](https://github.com/MrTBK/tunisPack)** | Industrial BI | Power Query M, DAX, Star Schema, LaTeX | 6-fact-table dimensional model, 12 DAX measures, and 5-page executive dashboard covering 27.7M produced units. |
+| **[SalesPulse](https://github.com/MrTBK/SalesPulse)** | Commercial BI | React, TypeScript, SQLite, Star Schema, RBAC | Sales intelligence platform on Sample Superstore with data quality ledger, 5-step CSV import wizard, and audit logs. |
 
 ---
 
@@ -75,6 +77,8 @@ portfolio/
 ├── dataforge.png         # DataForge pipeline engine preview
 ├── supplychainiq.png     # SupplyChainIQ logistics preview
 ├── masroufi.png          # Masroufi mobile budgeting preview
+├── salespulse.png        # SalesPulse commercial BI preview
+├── tunispack.png         # TunisPack industrial BI dashboard preview
 ├── competitions/         # Photographic highlights from competitions & hackathons
 │   ├── monopoly-hackathon.jpg
 │   ├── tcpc-2026.jpg
