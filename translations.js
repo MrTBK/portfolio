@@ -56,7 +56,7 @@ const translations = {
     "projects.tag": "Portfolio Showcase",
     "projects.heading": "Featured Projects",
     "projects.subtitle": "Selected projects spanning data engineering, BI analytics, software development, and applied AI.",
-    "projects.filter_all": "All (6)",
+    "projects.filter_all": "All (7)",
     "projects.filter_data": "Data & BI",
     "projects.filter_apps": "Web & Applications",
     "projects.filter_ai": "Applied AI & Analytics",
@@ -68,6 +68,11 @@ const translations = {
     "project.coficab_badge": "Enterprise Internship",
     "project.coficab_title": "Coficab BI Integration & AI",
     "project.coficab_desc": "Automotive cable data platform developed during summer internship at Coficab. Automated Excel data extraction, Python cleaning pipelines, SQL Server integration, Power BI reporting dashboards, a file management web app (Flask & Angular), and an AI chatbot for natural-language queries.",
+
+    "project.domjudge_badge": "Contest Infrastructure",
+    "project.domjudge_title": "Offline DOMjudge Cluster & ICPC Resolver",
+    "project.domjudge_desc": "Offline competitive programming judging cluster built on Docker Compose for Bee Battle (ESEN Hive Club, University of Manouba), serving 47 teams across 16 institutions over a multi-router LAN with no Internet access. Configured MariaDB 11.4, DOMjudge 9.0.1, up to 8 CPU-pinned judgehosts (custom chroot with PyPy 3.10, Rust, Go, Node.js 22, C#, Kotlin 2.1, C/C++, Java), mDNS routing (beebattle.local), standby failover via 60-second MariaDB dumps, Python Polygon package converter, headless-Chrome A4 PDFs, customized Twig/CSS UI, and an animated ICPC scoreboard resolver.",
+    "project.domjudge_org": "ESEN Hive Club · Oct-Nov 2026",
 
     "project.customer360_badge": "Customer Intelligence",
     "project.customer360_title": "Customer360 — Customer Analytics Platform",
@@ -258,7 +263,7 @@ const translations = {
     "projects.tag": "Portfolio & Réalisations",
     "projects.heading": "Projets Phares",
     "projects.subtitle": "Sélection de projets couvrant l'ingénierie des données, l'analyse décisionnelle, le développement logiciel et l'IA appliquée.",
-    "projects.filter_all": "Tous (6)",
+    "projects.filter_all": "Tous (7)",
     "projects.filter_data": "Données & BI",
     "projects.filter_apps": "Web & Applications",
     "projects.filter_ai": "IA Appliquée & Analyse",
@@ -270,6 +275,11 @@ const translations = {
     "project.coficab_badge": "Stage en Entreprise",
     "project.coficab_title": "Coficab — Intégration BI & IA",
     "project.coficab_desc": "Plateforme de données industrielles développée lors d'un stage d'été chez Coficab. Extraction automatisée depuis Excel, nettoyage via Python, intégration SQL Server, tableaux de bord Power BI, application web (Flask & Angular) et chatbot IA pour requêtes en langage naturel.",
+
+    "project.domjudge_badge": "Infrastructure de Concours",
+    "project.domjudge_title": "Cluster DOMjudge Hors-ligne & Résolveur ICPC",
+    "project.domjudge_desc": "Cluster de jugement hors ligne sous Docker Compose pour Bee Battle (ESEN Hive Club, Université de la Manouba), servant 47 équipes de 16 établissements sur un réseau local multi-routeurs sans accès Internet. Configuration de MariaDB 11.4, DOMjudge 9.0.1, jusqu'à 8 judgehosts épinglés par CPU (chroot personnalisé avec PyPy 3.10, Rust, Go, Node.js 22, C#, Kotlin 2.1, C/C++, Java), routage mDNS (beebattle.local), basculement sur serveur de secours via sauvegardes MariaDB toutes les 60 secondes, convertisseur Python de paquets Polygon, génération de PDF A4 via Chrome headless, interface Twig/CSS personnalisée et résolveur animé de classement ICPC.",
+    "project.domjudge_org": "ESEN Hive Club · Oct-Nov 2026",
 
     "project.customer360_badge": "Intelligence Client",
     "project.customer360_title": "Customer360 — Plateforme d'Analyse Client",
