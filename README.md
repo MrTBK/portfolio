@@ -34,10 +34,10 @@ This website showcases technical projects, professional experience, competitive 
 
 | Project | Domain | Tech Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **[COFICAB BI Platform](https://github.com/MrTBK/coficab-)** | Data & BI / AI | Python, SQL Server, Power BI, Flask, Angular | Enterprise automated ETL pipeline, dimensional warehouse, executive Power BI reports, and AI query chatbot. |
+| **[COFICAB BI Platform](https://github.com/MrTBK/coficab)** | Data & BI / AI | Python, SQL Server, Power BI, Flask, Angular | Enterprise automated ETL pipeline, dimensional warehouse, executive Power BI reports, and AI query chatbot. |
 | **Offline DOMjudge Cluster & ICPC Resolver** | Contest Infrastructure | Docker Compose, MariaDB 11.4, DOMjudge 9.0.1, Python, Twig & CSS | Offline judging cluster for Bee Battle (47 teams, 16 institutions, no Internet), 8 CPU-pinned judgehosts, 60s standby failover, Polygon package converter, and animated ICPC scoreboard resolver. |
 | **[Customer360](https://github.com/MrTBK/Customer360)** | Customer Analytics | Python, PostgreSQL, Power BI, Streamlit | Comprehensive customer intelligence analyzing 95k+ customers across the Olist dataset with RFM segmentation and cohort retention. |
-| **[DataForge Engine](https://github.com/MrTBK/dataforge)** | Data Engineering | Python, PostgreSQL, DuckDB, FastAPI | Lightweight ETL orchestration engine with schema validation, automated deduplication, and pipeline health observability. |
+| **[DataForge Engine](https://github.com/MrTBK/DataForge)** | Data Engineering | Python, PostgreSQL, DuckDB, FastAPI | Lightweight ETL orchestration engine with schema validation, automated deduplication, and pipeline health observability. |
 | **[SupplyChainIQ](https://github.com/MrTBK/SupplyChainIQ)** | Operations & Analytics | Python, scikit-learn, Power BI, FastAPI | Predictive demand forecasting with Prophet/ARIMA, safety stock optimization, and supplier performance scoring. |
 | **[MaintIQ](https://github.com/MrTBK/MaintIQ)** | Predictive Analytics | FastAPI, React 19, PostgreSQL, scikit-learn | Industrial equipment anomaly detection using rolling z-scores and maintenance lifecycle management. |
 | **[Masroufi (مصروفي)](https://github.com/MrTBK/Masroufi)** | Mobile Application | Flutter / Mobile, SQLite Local | 100% offline, privacy-first personal budgeting and expense tracking app with local SQLite storage. |
