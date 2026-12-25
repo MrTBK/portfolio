@@ -101,6 +101,15 @@ const translations = {
     "project.salespulse_badge": "Commercial BI",
     "project.salespulse_title": "SalesPulse — Commercial BI Platform",
     "project.salespulse_desc": "Full-stack sales intelligence platform built on Sample Superstore (5,009 orders, $2.3M revenue) with a SQLite star-schema warehouse, regional/product/customer drill-downs, data quality ledger, 5-step CSV import wizard, audit logs, and role-based access control.",
+    "project.olist_badge": "Power BI & MCP",
+    "project.olist_title": "Olist E-Commerce BI",
+    "project.olist_desc": "End-to-end BI solution on 9 official Olist CSVs (99,441 orders, 13.22M BRL delivered GMV): constellation warehouse, Power BI PBIP/TMDL/PBIR with 45 DAX measures, 6-month forecast ensemble (Theta 10.07% MAPE), typed FastMCP tools, LaTeX report, and Swiss Modern slides.",
+    "project.tarikhi_badge": "3D & Applied AI",
+    "project.tarikhi_title": "Tarikhi — 3D Historical Learning App",
+    "project.tarikhi_desc": "Interactive 3D educational app following Fatima al-Fihriya from Kairouan to Fez. Built with Three.js, React Three Fiber, FastAPI, SQLite FTS5 grounded Arabic dialogue, 17 offline voice clips, optional Gemini/Groq Whisper AI, and Docker.",
+    "project.proteome_badge": "Algorithms",
+    "project.proteome_title": "Human Proteome Word Search",
+    "project.proteome_desc": "Multi-pattern search of 2,964 English words across 20,588 human UniProt sequences (11.4M amino acids). Aho-Corasick cuts runtime from 83.4s to 8.25s (10.1x speedup) with a Tkinter GUI and LaTeX complexity report.",
 
     // Experience Section
     "exp.tag": "Career Track",
@@ -316,6 +325,15 @@ const translations = {
     "project.salespulse_badge": "BI Commerciale",
     "project.salespulse_title": "SalesPulse — Plateforme BI Commerciale",
     "project.salespulse_desc": "Plateforme full-stack d'intelligence commerciale sur Sample Superstore (5 009 commandes, 2,3 M$ de chiffre d'affaires) avec entrepôt SQLite en étoile, analyses régionales et clients, registre de qualité des données, assistant d'import CSV en 5 étapes et contrôle d'accès par rôle.",
+    "project.olist_badge": "Power BI & MCP",
+    "project.olist_title": "Olist E-Commerce BI",
+    "project.olist_desc": "Solution BI complète sur 9 CSV officiels Olist (99 441 commandes, 13,22 M BRL livrés) : entrepôt en constellation, projet Power BI PBIP/TMDL/PBIR (45 mesures DAX), prévision 6 mois (Theta 10,07 % MAPE), outils FastMCP typés, rapport LaTeX et soutenance Swiss Modern.",
+    "project.tarikhi_badge": "3D & IA appliquée",
+    "project.tarikhi_title": "Tarikhi — App historique 3D interactive",
+    "project.tarikhi_desc": "Application éducative 3D suivant Fatima al-Fihriya de Kairouan à Fès. Three.js, React Three Fiber, FastAPI, dialogue arabe ancré SQLite FTS5, 17 clips vocaux hors-ligne, IA Gemini/Groq Whisper optionnelle et Docker.",
+    "project.proteome_badge": "Algorithmique",
+    "project.proteome_title": "Mots anglais dans le protéome humain",
+    "project.proteome_desc": "Recherche multi-motifs de 2 964 mots anglais dans 20 588 séquences UniProt humaines (11,4 M d'acides aminés). Aho-Corasick réduit le temps de 83,4 s à 8,25 s (gain 10,1x) avec interface Tkinter et rapport LaTeX.",
 
     // Experience Section
     "exp.tag": "Parcours Professionnel",

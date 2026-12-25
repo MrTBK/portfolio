@@ -43,6 +43,9 @@ This website showcases technical projects, professional experience, competitive 
 | **[Masroufi (مصروفي)](https://github.com/MrTBK/Masroufi)** | Mobile Application | Flutter / Mobile, SQLite Local | 100% offline, privacy-first personal budgeting and expense tracking app with local SQLite storage. |
 | **[TunisPack Industries](https://github.com/MrTBK/tunisPack)** | Industrial BI | Power Query M, DAX, Star Schema, LaTeX | 6-fact-table dimensional model, 12 DAX measures, and 5-page executive dashboard covering 27.7M produced units. |
 | **[SalesPulse](https://github.com/MrTBK/SalesPulse)** | Commercial BI | React, TypeScript, SQLite, Star Schema, RBAC | Sales intelligence platform on Sample Superstore with data quality ledger, 5-step CSV import wizard, and audit logs. |
+| **[Olist E-Commerce BI](https://github.com/MrTBK/Olist-E-Commerce)** | E-Commerce BI | Power BI (PBIP/TMDL/PBIR), DAX, Python, SQLite, FastMCP | Constellation warehouse on 99,441 Olist orders, 45 DAX measures, 6-month forecast, FastMCP tools, LaTeX report, and Swiss Modern slides. |
+| **[Tarikhi](https://github.com/MrTBK/tarikhi)** | 3D & Applied AI | Three.js, React Three Fiber, FastAPI, SQLite FTS5, Docker | Interactive 3D historical learning app following Fatima al-Fihriya with Arabic lip-sync dialogue, offline audio, and quiz. |
+| **[Human Proteome Word Search](https://github.com/MrTBK/mots-anglais-proteome-humain)** | Algorithms & Bioinformatics | Python, Aho-Corasick, Tkinter, LaTeX | Exact multi-pattern search across 20,588 UniProt sequences (10.1x speedup) with desktop GUI and complexity report. |
 
 ---
 
